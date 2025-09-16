@@ -22,17 +22,17 @@
 6. Update PATH `export PATH=/opt/armv7-eabihf--glibc--bleeding-edge-2025.08-1/bin:$PATH`
 
 ### Download and compile buildroot
-1.Go to your working dir (e.g. home `cd ~`)
+1. Go to your working dir (e.g. home `cd ~`)
 2. Download buildroot `git clone git://git.buildroot.net/buildroot && cd buildroot`
 3. Set toolchain dir in buildroot if you download newer toolchain
- * make menuconfig
- * Navigate to Toolchain  --->
- * Properly set the Toolchain path, save and exit
+- `make menuconfig`
+- Navigate to Toolchain  --->
+- Properly set the Toolchain path, save and exit
 4. Compile it make -j$(nproc)
 5. You should see `>>>   Generating filesystem image rootfs.cpio` stage when compiling finished
 
 ### Download and build Linux
-1. Write `cd ..` and `git clone git clone https://github.com/Kamikoto232/linux_vita.git`
+1. Write `cd ..` and `git clone https://github.com/Kamikoto232/linux_vita.git`
 2. Move rootfs.cpio.xz to linux_vita folder `cd linux_vita && cp ../buildroot/output/images/rootfs.cpio.xz`
 3. Make defconfig `make ARCH=arm vita_defconfig`
 4. For tune your kernel `make ARCH=arm menuconfig`
