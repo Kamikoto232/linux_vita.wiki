@@ -26,7 +26,7 @@
 ### Download and compile buildroot
 1. Go to your working dir (e.g. home `cd ~`)
 2. Download buildroot `git clone git://git.buildroot.net/buildroot && cd buildroot`
-3. Copy [this](https://gist.githubusercontent.com/xerpi/ef487ec59a8246cb2823d007f5e8dfcb/raw/478a84b7257db1a01b8dd9b9f2809cfc1d919a16/.config) to file named `.config`. Must be `/buildroot/.config`
+3. Copy [xerpi's config](https://gist.githubusercontent.com/xerpi/ef487ec59a8246cb2823d007f5e8dfcb/raw/478a84b7257db1a01b8dd9b9f2809cfc1d919a16/.config) or [my config file](https://gist.github.com/Kamikoto232/a52adf2e0396af4af5d6408d0348df50) to file named `.config`. Must be `/buildroot/.config`
 3. Set toolchain dir in buildroot if you download newer toolchain
 - `make menuconfig`
 - Navigate to Toolchain  --->
@@ -42,6 +42,10 @@
 5. Build linux `make ARCH=arm CROSS_COMPILE=arm-linux- -j` \
 This will generate `arch/arm/boot/zImage` and `arch/arm/boot/dts/vita/{vita1000.dtb,vita2000.dtb,pstv.dtb}`
 
+# Problems
 If Linux wont boot and stuck on "Jumping to linux" try other usb ports, compress zImage to zip archive, send it to `ux0:/linux/zImage.zip` and decopmpress it by vitashell. Also try send archive multiple times. \
 Also disable all sd2vita plugins aka YAMT, with it linux stuck on `clk: disabling unused clocks` \
-If anyway stuck, try again, idk but sometimes its works
+If anyway stuck, try again, idk but sometimes its works \
+
+We dont have drm driver for startup new weston \
+Maybe need compile older kernel (5.4-5.15) and buildroot 2023.08 with older toolchain for use fbdev backend
