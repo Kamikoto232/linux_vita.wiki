@@ -48,4 +48,5 @@ Also disable all sd2vita plugins aka YAMT, with it linux stuck on `clk: disablin
 If anyway stuck, try again, idk but sometimes its works \
 
 We dont have drm driver for startup new weston \
-Maybe need compile older kernel (5.4-5.15) and buildroot 2023.08 with older toolchain for use fbdev backend
+Maybe need compile older kernel (5.4-5.15) and buildroot 2023.08 with older toolchain for use fbdev backend \
+[This](https://github.com/openpvrsgx-devgroup/linux_openpvrsgx) is repo may be helpful for to be gpu working
