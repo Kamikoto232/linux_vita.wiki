@@ -25,7 +25,7 @@
 
 ### Download and compile buildroot
 1. Go to your working dir (e.g. home `cd ~`)
-2. Download buildroot `git clone git://git.buildroot.net/buildroot && cd buildroot`
+2. Download buildroot `git clone git://git.buildroot.net/buildroot && cd buildroot` or from here `https://buildroot.org/downloads/` and `tar -xzf buildroot-2023.08.tar.gz` for example
 3. Copy [xerpi's config](https://gist.githubusercontent.com/xerpi/ef487ec59a8246cb2823d007f5e8dfcb/raw/478a84b7257db1a01b8dd9b9f2809cfc1d919a16/.config) or [my config file](https://gist.github.com/Kamikoto232/a52adf2e0396af4af5d6408d0348df50) to file named `.config`. Must be `/buildroot/.config`
 3. Set toolchain dir in buildroot if you download newer toolchain
 - `make menuconfig`
